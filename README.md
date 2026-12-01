@@ -1,4 +1,4 @@
-# 🎬 /analyze-video
+# /analyze-video
 
 [![CI](https://github.com/evillollive/Analyze-Video-Skill/actions/workflows/ci.yml/badge.svg)](https://github.com/evillollive/Analyze-Video-Skill/actions/workflows/ci.yml)
 [![GitHub release](https://img.shields.io/github/v/release/evillollive/Analyze-Video-Skill)](https://github.com/evillollive/Analyze-Video-Skill/releases)
@@ -145,36 +145,6 @@ Just look at the 2:30 to 3:15 section of this clip.
 Save just the audio from this video to my Downloads folder.
 ```
 
-## Manual script workflow
-
-You can also run the runtime directly:
-
-```bash
-python3 scripts/process.py \
-  --source "/path/or/video-url" \
-  --out-dir /tmp/analyze-video-demo
-```
-
-The command writes `manifest_lite.json`, `manifest.json`, contact sheets, selected-frame candidates, transcript files when available, and a pipeline report. Then generate frame picks:
-
-```bash
-python3 scripts/select_frames.py /tmp/analyze-video-demo/manifest_lite.json 10
-```
-
-Before building a Word document, validate the spec and lint its quality:
-
-```bash
-python3 scripts/validate_spec_paths.py /tmp/analyze-video-demo/spec.json
-python3 scripts/lint_spec_quality.py /tmp/analyze-video-demo/spec.json
-node scripts/build-docx.js --spec /tmp/analyze-video-demo/spec.json
-```
-
-For guarded end-to-end runs, see:
-
-```bash
-python3 scripts/run_guarded_pipeline.py --help
-```
-
 ## What's in the box
 
 ```text
@@ -294,22 +264,10 @@ YouTube changes its player every few weeks, and yt-dlp usually ships a fix withi
 
 Direct links to a media file or an HLS/DASH manifest (`.mp4`, `.webm`, `.m3u8`, `.mpd`, etc.) still download with ffmpeg alone when yt-dlp is missing or fails. For anything else, the fallback is always available: download the video yourself and pass the local file path.
 
-## Help share it
-
-If this is useful, star the repo, share the [latest release](https://github.com/evillollive/Analyze-Video-Skill/releases/latest), or use the launch copy and checklist in [`docs/SHARING.md`](docs/SHARING.md).
-
-Good search phrases for people who need this:
-
-- analyze YouTube videos with Claude
-- AI video to Word report
-- timestamped video analysis with screenshots
-- Claude Code video analysis skill
-- yt-dlp Whisper docx video report
-
 ## Contributing
 
-Found a bug? Have an idea? PRs and issues are welcome.
+Found a bug or have an idea? Issues and pull requests are welcome. To run the scripts by hand, see the [manual script workflow](docs/MANUAL-WORKFLOW.md).
 
 ## License
 
-[AGPL-3.0](LICENSE). This project will always be open source. Fork it, improve it, share it. Just keep it open.
+AGPL-3.0-or-later. See [LICENSE](LICENSE).
