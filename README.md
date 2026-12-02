@@ -1,3 +1,5 @@
+<img src=".claude-plugin/icon.png" alt="Analyze Video icon: a dark reel of amber frames around a play button" width="96" align="right">
+
 # /analyze-video
 
 [![CI](https://github.com/evillollive/Analyze-Video-Skill/actions/workflows/ci.yml/badge.svg)](https://github.com/evillollive/Analyze-Video-Skill/actions/workflows/ci.yml)

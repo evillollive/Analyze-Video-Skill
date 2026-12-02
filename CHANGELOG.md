@@ -4,6 +4,9 @@ All notable changes to `/analyze-video` are documented here.
 
 ## [Unreleased]
 
+### Added
+- **Icon.** A reel of amber frames around a play button, a nod to View-Master reels. `.claude-plugin/icon.png` (1024 px) is the plugin icon that Claude Code and plugin directories show, `docs/assets/icon.svg` is the source, and the README shows it in its header.
+
 ## [1.14.1] - 2026-12-01
 
 Install instructions for the Claude app, Claude Code and other agents, with a one-command Claude Code install from this repository's plugin marketplace. The license now names Alex Perrault as the copyright holder.
