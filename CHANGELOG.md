@@ -7,6 +7,9 @@ All notable changes to `/analyze-video` are documented here.
 ### Changed
 - **Install instructions by app.** The README's install section now has a route for the Claude app (upload the `.skill` file), Claude Code (install from this repository's plugin marketplace in one command, or two on older versions, and update with `/plugin marketplace update`), and Codex or other agents. A test checks that the README's install lines match the marketplace and plugin names, so a rename can't break them silently.
 
+### Fixed
+- **Copyright holder.** `LICENSE` now names Alex Perrault instead of the GitHub account name, matching Mapper Keeper.
+
 ## [1.14.0] - 2026-11-14
 
 Best-quality copies now take YouTube's higher-bitrate Premium streams, check free space first and keep the user's cookies file safe. The skill can remember its usual answers, make captions for local video files, and build the analysis-lens documents again, with fuller pages.
