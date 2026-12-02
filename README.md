@@ -8,6 +8,8 @@
 
 `/analyze-video` is a skill for any AI coding agent that can run shell commands (Claude Code, Codex, and others). It turns YouTube, Vimeo, TikTok, X, Twitch, and local videos into polished `.docx` reports. It uses [yt-dlp](https://github.com/yt-dlp/yt-dlp), ffmpeg, contact sheets, optional Whisper transcription, and a guarded, token-efficient frame-selection workflow. Need only the subtitles? It can also download SRT, VTT, or plain-text captions without the report, or save a verified best-quality copy of the video or just its audio.
 
+**[Install in 60 seconds](#install-in-60-seconds)** in the Claude app, Claude Code, Codex, or any agent that loads skills from a folder.
+
 ![Preview of analyze-video contact sheet and generated report](docs/assets/demo-preview.svg)
 
 ## Why people use it
@@ -93,9 +95,36 @@ Big videos used to time out and restart from zero. Now the skill picks up where 
 
 ## Install in 60 seconds
 
-Download the latest `analyze-video.skill` from the [releases page](https://github.com/evillollive/Analyze-Video-Skill/releases/latest) and add it through your agent's skill settings (in Claude, upload it as a skill). The `.skill` file is a zip of the skill folder, so agents that load skills from a folder can use the unzipped `analyze-video/` directly.
+Pick the route for where you use AI. Each one installs the same skill.
 
-To run it from a clone of this repository (Claude Code and Codex read the plugin files here):
+### Claude app (claude.ai or Claude desktop)
+
+1. Download `analyze-video.skill` from the [latest release](https://github.com/evillollive/Analyze-Video-Skill/releases/latest).
+2. Upload it in Claude's skill settings.
+3. Ask Claude to analyze a video. The first run checks for the tools it needs and installs what's missing.
+
+To update, download the newest `.skill` file and upload it again. YouTube often blocks downloads from cloud computers, so if a YouTube link fails in the Claude app, see [When a site blocks the download](#when-a-site-blocks-the-download). Local files and most other sites work as usual.
+
+### Claude Code
+
+One command (Claude Code 2.1.275 or later):
+
+```text
+/plugin install analyze-video --marketplace evillollive/analyze-video-skill
+```
+
+On older versions, add the marketplace first, then install:
+
+```text
+/plugin marketplace add evillollive/Analyze-Video-Skill
+/plugin install analyze-video@Analyze-Video-Skill
+```
+
+To get new releases later, run `/plugin marketplace update Analyze-Video-Skill`.
+
+### Codex and other agents
+
+The `.skill` file from the [latest release](https://github.com/evillollive/Analyze-Video-Skill/releases/latest) is a zip of the skill folder, so any agent that loads skills from a folder can use the unzipped `analyze-video/` directly. Or run it from a clone of this repository (Codex reads the plugin files here):
 
 ```bash
 git clone https://github.com/evillollive/Analyze-Video-Skill.git
