@@ -4,6 +4,10 @@ All notable changes to `/analyze-video` are documented here.
 
 ## [Unreleased]
 
+## [1.14.1] - 2026-12-01
+
+Install instructions for the Claude app, Claude Code and other agents, with a one-command Claude Code install from this repository's plugin marketplace. The license now names Alex Perrault as the copyright holder.
+
 ### Changed
 - **Install instructions by app.** The README's install section now has a route for the Claude app (upload the `.skill` file), Claude Code (install from this repository's plugin marketplace in one command, or two on older versions, and update with `/plugin marketplace update`), and Codex or other agents. A test checks that the README's install lines match the marketplace and plugin names, so a rename can't break them silently.
 
